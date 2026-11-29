@@ -41,6 +41,7 @@ Unlike other awesome-ai lists that focus on frameworks and SDKs, this list focus
 - [Codex CLI](https://github.com/openai/codex) — OpenAI's agentic coding assistant. Runs in the terminal with sandboxed execution.
 - [Goose](https://github.com/block/goose) — Block's open-source, extensible AI agent. Local-first, MCP-based tool integration. Part of the Linux Foundation's Agentic AI Foundation.
 - [BeeAI](https://github.com/i-am-bee/beeai) — IBM's open-source platform for discovering, running, and sharing AI agents across frameworks. Built on ACP.
+- [Orkas](https://orkas.ai/?source=gh_shrikeagents) — MIT-licensed desktop workspace that coordinates specialist agents around shared projects and runs enabled automations on an assigned device.
 
 ## Agent Frameworks
 
